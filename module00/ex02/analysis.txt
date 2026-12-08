@@ -1,0 +1,46 @@
+# Exercise 02 – Lease Analysis
+
+## 1. Standard Notice Period
+
+According to Article L-212 of the Housing Code, the standard tenant notice period is three months.
+
+## 2. Eligibility for Reduced Notice
+
+Yes. The tenant is eligible for a reduced one-month notice period.
+
+According to Article L-213 (1), the notice period is reduced to one month when the home is located in a high-demand rental area.
+
+The rented property is located in Light City, which is explicitly listed in the appendix as a high-demand rental area.
+
+The tenant must state the reason in the notice letter and provide supporting proof when sending it.
+
+## 3. Earliest Possible Departure Date
+
+According to Article L-214, the notice period starts on the day the landlord receives the notice letter.
+
+Since the tenant qualifies for a one-month notice period, the earliest departure date is one month after the landlord receives the notice.
+
+An exact calendar date cannot be calculated because the date of receipt is not provided.
+
+According to Article L-215, the tenant only owes rent and charges for the duration of the notice period, unless a new tenant occupies the home earlier with the landlord's agreement.
+
+## 4. Forbidden Clauses
+
+The following clauses violate Article L-220:
+
+- Article 4.1: Requires rent payment exclusively by direct debit. This violates Article L-220 (a).
+- Article 4.2: Imposes a 10% penalty for every week of late payment. This violates Article L-220 (b).
+- Article 7.3: Requires the tenant to use an insurance company chosen by the landlord. This violates Article L-220 (d).
+- Article 7.5: Completely prohibits pets without making an exception for dangerous species. This violates Article L-220 (c).
+
+## 5. Legal Effect of Forbidden Clauses
+
+According to Article L-220, forbidden clauses are deemed unwritten and have no legal effect.
+
+The remaining parts of the tenancy agreement continue to apply.
+
+## Conclusion
+
+The tenant qualifies for a one-month notice period because the property is located in Light City, a high-demand rental area.
+
+The four clauses identified above are forbidden and have no legal effect under Article L-220.

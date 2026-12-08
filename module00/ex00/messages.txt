@@ -1,0 +1,24 @@
+MESSAGE 1 
+
+-Tool used: AI
+-Original prompt: write me an email for my boss
+-Result: [Write 1-2 sentences describing the actual answer]
+-Improved prompt: [Write the improved email prompt]
+-Result :[Write a short description of the new answer ]
+-What made the difference : [Explain the importance of context and constraints]
+
+MESSAGE 2
+-Tool used: AI
+-Original prompt: dinner idea  
+-Result: [Describe the actual answer]
+-Improved prompt: [Write the improved dinner prompt]
+-Result: [Describe the new answer]
+-what made the difference: [Explain the difference]
+
+MESSAGE 3
+-Tool used: AI
+-Original prompt: explain pensions  
+-Result: [Describe the actual answer]
+-Improved prompt: [Write the improved pensions prompt]
+-Result: [Describe the new answer]
+-what made the difference: [Explain the difference]

@@ -1,0 +1,26 @@
+Analyze the attached refrigerator image.
+
+Identify all visible food items.
+
+I live with my partner and two children,
+aged 9 and 6.
+
+Plan 5 dinners for my family.
+
+Requirements:
+- Day 1: 4 people
+- Day 2: 4 people
+- Day 3: 5 people (Sam is visiting)
+- Day 4: 4 people
+- Day 5: 4 people
+- Sam has a nut allergy.
+- Each meal must take 30 minutes or less.
+- Use as much food from the fridge as possible.
+- Extra shopping must not exceed 60 euros.
+
+Our family likes pasta, rice, chicken
+and simple homemade meals.
+
+Write the answer in English.
+Follow the exact menus.txt structure
+from the assignment.
