@@ -1,24 +1,47 @@
-MESSAGE 1 
+# EXERCISE 00 – TALKING TO AN AI
 
--Tool used: AI
--Original prompt: write me an email for my boss
--Result: [Write 1-2 sentences describing the actual answer]
--Improved prompt: [Write the improved email prompt]
--Result :[Write a short description of the new answer ]
--What made the difference : [Explain the importance of context and constraints]
+## MESSAGE 1
 
-MESSAGE 2
--Tool used: AI
--Original prompt: dinner idea  
--Result: [Describe the actual answer]
--Improved prompt: [Write the improved dinner prompt]
--Result: [Describe the new answer]
--what made the difference: [Explain the difference]
+- **Tool used:** ChatGPT
 
-MESSAGE 3
--Tool used: AI
--Original prompt: explain pensions  
--Result: [Describe the actual answer]
--Improved prompt: [Write the improved pensions prompt]
--Result: [Describe the new answer]
--what made the difference: [Explain the difference]
+- **Original prompt:** write me an email for my boss
+
+- **Result:** ChatGPT provided a general professional email template to communicate with a boss. However, it did not know the purpose of the email or the situation, so the result was not specific.
+
+- **Improved prompt:** I work at Lumio, a lamp company. My manager is Marek. Our company is moving its headquarters from Light City to Magrathea in five weeks, and I am moving with my family. Write a polite and professional email to Marek asking for the exact moving date and time, what employees need to prepare, what moving expenses the company will cover, and whether any support is available for employees and their families. Keep the email clear, concise, and use a professional email format.
+
+- **Result:** ChatGPT drafted a professional email addressed to Marek. It included questions about the moving schedule, employee preparations, covered expenses, and support for families.
+
+- **What made the difference:** The improved prompt provided the work context, a clear goal, specific questions, and the required email format, making the response relevant to my actual situation.
+
+---
+
+## MESSAGE 2
+
+- **Tool used:** ChatGPT
+
+- **Original prompt:** dinner idea
+
+- **Result:** ChatGPT suggested a general dinner idea without knowing how many people would eat, their ages, or how much time was available to prepare the meal.
+
+- **Improved prompt:** I live with my partner and our two children, aged 9 and 6. We are preparing to move from Light City to Magrathea in five weeks, so we are busy packing moving boxes. Suggest one simple, family-friendly dinner for four people that is quick to prepare in 30 minutes or less. Give me the ingredients, quantities, preparation steps, and cooking time. Present the answer as a short recipe.
+
+- **Result:** ChatGPT suggested a simple family dinner with ingredients, quantities, preparation steps, and an estimated preparation time. The recipe was designed to be quick and suitable for a busy family.
+
+- **What made the difference:** Adding the family situation, the moving context, the time limit, and the requested recipe format made the suggestion more practical and useful.
+
+---
+
+## MESSAGE 3
+
+- **Tool used:** ChatGPT
+
+- **Original prompt:** explain pensions
+
+- **Result:** ChatGPT gave a general explanation of pensions, including their purpose and how people receive money after retirement. The explanation was not adapted to a child's age or level of understanding.
+
+- **Improved prompt:** My 9-year-old child asked me why their grandmother does not work anymore. Explain pensions in very simple language that a 9-year-old can understand. Describe what retirement means, why people receive a pension when they stop working, and give a simple everyday example. Keep the explanation short, friendly, and easy to understand.
+
+- **Result:** ChatGPT explained that people usually work and save or contribute money during their working years. When they become older and retire, they may receive a pension to help pay for their needs. It used simple language and an everyday example suitable for a child.
+
+- **What made the difference:** Specifying the child's age, the reason for the question, and the desired simple language helped ChatGPT produce an explanation that was easier for a 9-year-old to understand.

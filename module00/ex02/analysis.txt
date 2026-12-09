@@ -1,46 +1,59 @@
-# Exercise 02 – Lease Analysis
+EXERCISE 02 — LEASE ANALYSIS
 
-## 1. Standard Notice Period
+1. Applicable rules
 
-According to Article L-212 of the Housing Code, the standard tenant notice period is three months.
+The lease is for an unfurnished home used as the tenant's main residence. Article L-210 of the Housing Code says that Book II, Title I applies to this type of tenancy throughout the Galactic Union. Its provisions are mandatory, and no contract may depart from them to the detriment of the tenant.
 
-## 2. Eligibility for Reduced Notice
+2. Notice period
 
-Yes. The tenant is eligible for a reduced one-month notice period.
+Under Article L-212, the normal notice period for a tenant is three months. However, Article L-213 reduces it to one month in specified cases.
 
-According to Article L-213 (1), the notice period is reduced to one month when the home is located in a high-demand rental area.
+Two of those cases apply to Marek:
 
-The rented property is located in Light City, which is explicitly listed in the appendix as a high-demand rental area.
+- The rented home is in Light City, which is expressly listed as a high-demand rental area in the Appendix to the Housing Code.
+- The tenant is relocated by their employer. Marek's employer is moving its headquarters from Light City to Magrathea, and Marek is moving in connection with that relocation.
 
-The tenant must state the reason in the notice letter and provide supporting proof when sending it.
+To use the reduced period, Marek must state the reason in the notice letter and provide supporting proof when sending it. Suitable proof would be written confirmation from the employer confirming the relocation. If the reason is not stated or proof is not provided, the three-month notice period applies.
 
-## 3. Earliest Possible Departure Date
+3. How and when notice takes effect
 
-According to Article L-214, the notice period starts on the day the landlord receives the notice letter.
+Article L-214 allows notice by:
 
-Since the tenant qualifies for a one-month notice period, the earliest departure date is one month after the landlord receives the notice.
+- Recorded delivery with acknowledgement of receipt;
+- Bailiff's notice; or
+- Hand delivery against a signed receipt.
 
-An exact calendar date cannot be calculated because the date of receipt is not provided.
+The notice period starts on the date the landlord actually receives the notice letter, not the date Marek sends it. Therefore, the exact departure date depends on the receipt date.
 
-According to Article L-215, the tenant only owes rent and charges for the duration of the notice period, unless a new tenant occupies the home earlier with the landlord's agreement.
+If the landlord receives the notice on 9 December 2026, the one-month notice period ends on 9 January 2027.
 
-## 4. Forbidden Clauses
+The scenario says the move to Magrathea is in five weeks. Five weeks after 9 December 2026 is 13 January 2027. Therefore, the one-month notice period is compatible with the planned move if the landlord receives the letter promptly. To finish the notice period by 13 January 2027, the landlord must receive the letter no later than 13 December 2026.
 
-The following clauses violate Article L-220:
+Marek should keep proof of delivery and confirm the actual receipt date.
 
-- Article 4.1: Requires rent payment exclusively by direct debit. This violates Article L-220 (a).
-- Article 4.2: Imposes a 10% penalty for every week of late payment. This violates Article L-220 (b).
-- Article 7.3: Requires the tenant to use an insurance company chosen by the landlord. This violates Article L-220 (d).
-- Article 7.5: Completely prohibits pets without making an exception for dangerous species. This violates Article L-220 (c).
+Under Article L-215, rent and charges remain payable for the duration of the notice period, unless a new tenant occupies the home earlier with the landlord's agreement.
 
-## 5. Legal Effect of Forbidden Clauses
+4. Forbidden clauses in the lease
 
-According to Article L-220, forbidden clauses are deemed unwritten and have no legal effect.
+Article L-220 says that certain clauses are deemed unwritten. This means they have no effect, while the rest of the contract continues to apply.
 
-The remaining parts of the tenancy agreement continue to apply.
+The following clauses in the lease are forbidden:
 
-## Conclusion
+- Article 4.1 — Exclusive direct debit: The lease requires rent to be paid exclusively by direct debit. Article L-220(a) forbids requiring the tenant to pay rent by direct debit.
+- Article 4.2 — Late-payment penalty: The lease imposes a penalty of 10% of the rent for every week of delay. Article L-220(b) forbids penalties or fines for late payment of rent or charges.
+- Article 7.3 — Mandatory VOGON INSURANCE: The lease requires the tenant to insure the home exclusively with the landlord's chosen insurer. Article L-220(d) forbids requiring insurance with an insurer chosen by the landlord.
+- Article 7.5 — Blanket pet ban: The lease forbids every pet. Article L-220(c) forbids a general pet ban, except for species classified as dangerous.
 
-The tenant qualifies for a one-month notice period because the property is located in Light City, a high-demand rental area.
+These four clauses have no effect under Article L-220.
 
-The four clauses identified above are forbidden and have no legal effect under Article L-220.
+The lease does not appear to contain a clause making the tenant pay for preparation of the inventory of fixtures, which is the other type of clause listed in Article L-220(e).
+
+5. Conclusion
+
+Marek can rely on the one-month reduced notice period under Article L-213 because the home is in the listed high-demand area of Light City and the move is connected to the employer's relocation.
+
+The notice letter must state the reason and include proof of the relocation when sent. The one-month period starts only when the landlord receives the notice.
+
+If the landlord receives the letter on 9 December 2026, the notice period ends on 9 January 2027. This is before the planned move in five weeks, on 13 January 2027.
+
+The four lease clauses identified above are deemed unwritten under Article L-220.

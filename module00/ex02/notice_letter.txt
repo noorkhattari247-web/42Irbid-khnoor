@@ -1,30 +1,30 @@
-# Notice of Termination of Tenancy
+MAREK [SURNAME]
+Tenant — 27 Towel Avenue, 3rd floor, left door
+Light City, Ursa Minor Beta
 
-**To:** Vogsphere Lettings  
-**Address:** Office 4812-B, Administrative Tower, No. 9, Vogsphere
+9 December 2026
 
-**Subject: Notice of Termination of Tenancy – One-Month Notice Period**
+To:
+Vogsphere Lettings
+Office 4812-B, Administrative Tower
+No. 9, Vogsphere
 
-Dear Mr. Jeltzbaum,
+Subject: Notice to terminate tenancy — 27 Towel Avenue, Light City
 
-I am writing to formally notify you of my intention to terminate my tenancy agreement for the property located at:
+Dear Vogsphere Lettings,
 
-27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta.
+I am writing to give formal notice that I wish to terminate my tenancy of the home at 27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta.
 
-I am requesting a reduced one-month notice period under Article L-213 (1) of the Housing Code of the Galactic Union.
+I am relying on the reduced one-month notice period under Article L-213 of the Housing Code of the Galactic Union. The property is located in Light City, which is listed as a high-demand rental area in the Appendix to the Housing Code. In addition, my employer is relocating its headquarters from Light City to Magrathea, and I am moving in connection with that employer relocation.
 
-The property is located in Light City, which is listed as a high-demand rental area in the appendix to the Housing Code. Therefore, I am legally entitled to the reduced notice period.
+I enclose written confirmation from my employer as supporting proof of the relocation. Please confirm the date on which you receive this notice, as Article L-214 provides that the notice period begins on the date the landlord receives the letter.
 
-According to Article L-214, the notice period will begin on the date you receive this letter.
+I understand that rent and charges remain payable for the applicable notice period, subject to Article L-215.
 
-Please confirm receipt of this notice and the resulting termination date.
+Please acknowledge receipt of this notice in writing and confirm the final date of my tenancy once the receipt date has been established.
 
-Thank you for your cooperation.
+Yours faithfully,
 
-Yours sincerely,
+Marek [SURNAME]
 
-[Your First Name] [Your Last Name]
-
-[Date]
-
-[Signature]
+Enclosure: Employer confirmation of relocation
